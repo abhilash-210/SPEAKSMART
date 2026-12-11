@@ -1,0 +1,51 @@
+{
+  "model_mode": "trained_real",
+  "cv_strategy": "5-fold GroupKFold (speaker-independent, video-level aggregation)",
+  "n_features": 512,
+  "n_windows": 538,
+  "n_speakers": 45,
+  "speaker_independent_test_metrics": {
+    "Topic": {
+      "MAE": 0.401,
+      "RMSE": 0.533,
+      "R2": -0.125,
+      "Spearman_rho": -0.136
+    },
+    "Content": {
+      "MAE": 0.349,
+      "RMSE": 0.471,
+      "R2": -0.06,
+      "Spearman_rho": -0.047
+    },
+    "Clarity": {
+      "MAE": 0.431,
+      "RMSE": 0.536,
+      "R2": -0.066,
+      "Spearman_rho": -0.073
+    },
+    "Voice & Talk": {
+      "MAE": 0.147,
+      "RMSE": 0.186,
+      "R2": -0.025,
+      "Spearman_rho": 0.0
+    },
+    "Eye Contact": {
+      "MAE": 0.131,
+      "RMSE": 0.163,
+      "R2": -0.0,
+      "Spearman_rho": 0.115
+    },
+    "Nonverbal Expressiveness": {
+      "MAE": 0.382,
+      "RMSE": 0.484,
+      "R2": 0.031,
+      "Spearman_rho": 0.132
+    },
+    "Overall Rating": {
+      "MAE": 0.408,
+      "RMSE": 0.532,
+      "R2": -0.062,
+      "Spearman_rho": -0.116
+    }
+  }
+}
